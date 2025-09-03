@@ -1,0 +1,11 @@
+﻿services:
+  postgres:
+    image: postgres:latest
+    container_name: lab6_db
+    restart: always
+    environment:
+      POSTGRES_DB: lab6
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5131:5432"
