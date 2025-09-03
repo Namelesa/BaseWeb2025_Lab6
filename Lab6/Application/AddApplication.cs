@@ -5,6 +5,7 @@ using Lab6.Application.Computer.Validator;
 using Lab6.Application.Employee;
 using Lab6.Application.Employee.Dto;
 using Lab6.Application.Employee.Validator;
+using Microsoft.EntityFrameworkCore;
 
 namespace Lab6.Application;
 

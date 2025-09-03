@@ -2,6 +2,7 @@ using AutoMapper;
 using FluentValidation;
 using FluentValidation.Results;
 using Lab6.Core.BaseEntity;
+using KeyNotFoundException = System.Collections.Generic.KeyNotFoundException;
 
 namespace Lab6.Application.BaseEntity;
 
